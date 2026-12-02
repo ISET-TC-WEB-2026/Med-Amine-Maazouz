@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | CraftLikeSteve</title>
+    <link rel="icon" href="image/logo01.png">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mesStyless.css">
+</head>
+<body>
+    <script src="basket.js"></script>
+    <script>
+        showSummary();
+        showCount();
+    </script>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo01.png" alt="CraftLikeSteve logo"></a>
+            <span class="stt">CraftLikeSteve</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basket.html">Basket (<span id="basket-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <a class="back-link" href="basket.html">&larr; Back to basket</a>
+        <h1>Checkout</h1>
+        <div class="form-panel">
+            <h2>Your order</h2>
+            <ul id="summary-list"></ul>
+            <p class="basket-total">Total: <span id="summary-total">0.00</span> TND</p>
+        </div>
+        <div class="form-panel">
+            <h2>Your details</h2>
+
+            <form id="checkout-form" onsubmit="confirmOrder(); return false;">
+                <label for="first-name">First name</label>
+                <input type="text" id="first-name" placeholder="Your first name" required>
+
+                <label for="last-name">Last name</label>
+                <input type="text" id="last-name" placeholder="Your last name" required>
+
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" placeholder="e.g. 20123456" pattern="[0-9+ ]{8}" title="number with 8 didgets" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="name@example.com" required>
+
+                <label for="address">Address</label>
+                <input type="text" id="address" placeholder="Street and number" required>
+
+                <label for="city">City</label>
+                <input type="text" id="city" placeholder="Your city" required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" placeholder="Your age" min="1" max="120" required>
+
+                <button type="submit" class="btn">Confirm</button>
+                <button type="reset" class="btn btn-light">Reset</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CraftLikeSteve. Everything you need for your DIY projects.</p>
+    </footer>
+</body>
+</html>

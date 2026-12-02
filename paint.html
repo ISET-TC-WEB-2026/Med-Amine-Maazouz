@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paint products | CraftLikeSteve</title>
+    <link rel="icon" href="image/logo01.png">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mesStyless.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo01.png" alt="CraftLikeSteve logo"></a>
+            <span class="stt">CraftLikeSteve</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basket.html">Basket (<span id="basket-count">0</span>)</a>
+        </nav>
+    </header>
+
+     <script src="basket.js"></script>
+    <script>
+        showCount();
+    </script>
+    
+    <main class="page">
+        <a class="back-link" href="index.html">&larr; Back to categories</a>
+        <h1>Paint products</h1>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image/wallfiller.png" alt="Wall filler">
+                <div class="product-info">
+                    <h3>Wall filler</h3>
+                    <p class="price">10,5 TND</p>
+                    <button class="btn" onclick="addToBasket('Wall filler', 10.5)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/intP.png" alt="Wall paint (interior)">
+                <div class="product-info">
+                    <h3>Wall paint (interior)</h3>
+                    <p class="price">79,9 TND</p>
+                    <a class="btn" href="interior-colors.html">Check</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/paintRll.png" alt="Paint roller">
+                <div class="product-info">
+                    <h3>Paint roller</h3>
+                    <p class="price">18,5 TND</p>
+                    <button class="btn" onclick="addToBasket('Paint roller', 18.5)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/paintT.png" alt="Painter's Tape">
+                <div class="product-info">
+                    <h3>Painter's Tape</h3>
+                    <p class="price">9,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Painter\'s Tape', 9.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/Paintbrush.png" alt="Paint brush">
+                <div class="product-info">
+                    <h3>Paint brush</h3>
+                    <p class="price">7,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Paint brush', 7.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/extP.png" alt="Wall paint (exterior)">
+                <div class="product-info">
+                    <h3>Wall paint (exterior)</h3>
+                    <p class="price">85 TND</p>
+                    <a class="btn" href="exterior-colors.html">Check</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/w&mP.png" alt="Wood and metal paint">
+                <div class="product-info">
+                    <h3>Wood and metal paint</h3>
+                    <p class="price">50 TND</p>
+                    <button class="btn" onclick="addToBasket('Wood and metal paint', 50)">Add to basket</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CraftLikeSteve. Everything you need for your DIY projects.</p>
+    </footer>
+</body>
+</html>

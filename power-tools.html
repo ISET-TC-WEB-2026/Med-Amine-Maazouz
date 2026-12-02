@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power tools | CraftLikeSteve</title>
+    <link rel="icon" href="image/logo01.png">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mesStyless.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo01.png" alt="CraftLikeSteve logo"></a>
+            <span class="stt">CraftLikeSteve</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basket.html">Basket (<span id="basket-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <a class="back-link" href="index.html">&larr; Back to categories</a>
+        <h1>Power tools</h1>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image/CrdDD.jpg" alt="Cordless drill driver">
+                <div class="product-info">
+                    <h3>Cordless drill driver</h3>
+                    <p class="price">200 TND</p>
+                    <button class="btn" onclick="addToBasket('Cordless drill driver', 200)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/ImpD.jpg" alt="Impact Driver">
+                <div class="product-info">
+                    <h3>Impact Driver</h3>
+                    <p class="price">499,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Impact Driver', 499.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/jgsw.jpg" alt="Jigsaw">
+                <div class="product-info">
+                    <h3>Jigsaw</h3>
+                    <p class="price">45 TND</p>
+                    <button class="btn" onclick="addToBasket('Jigsaw', 45)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/crclS.jpg" alt="Circular Saw">
+                <div class="product-info">
+                    <h3>Circular Saw</h3>
+                    <p class="price">699,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Circular Saw', 699.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/RdmO.jpg" alt="Random orbit sander">
+                <div class="product-info">
+                    <h3>Random orbit sander</h3>
+                    <p class="price">350 TND</p>
+                    <button class="btn" onclick="addToBasket('Random orbit sander', 350)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/anglGrnd.jpg" alt="Angle grinders">
+                <div class="product-info">
+                    <h3>Angle grinders</h3>
+                    <p class="price">179,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Angle grinders', 179.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/oscllMT.jpg" alt="Oscillating Multi-tools">
+                <div class="product-info">
+                    <h3>Oscillating Multi-tools</h3>
+                    <p class="price">152 TND</p>
+                    <button class="btn" onclick="addToBasket('Oscillating Multi-tools', 152)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/heatgun.jpg" alt="Heat gun">
+                <div class="product-info">
+                    <h3>Heat gun</h3>
+                    <p class="price">90 TND</p>
+                    <button class="btn" onclick="addToBasket('Heat gun', 90)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/hggun.jpg" alt="Hot glue gun">
+                <div class="product-info">
+                    <h3>Hot glue gun</h3>
+                    <p class="price">29 TND</p>
+                    <button class="btn" onclick="addToBasket('Hot glue gun', 29)">Add to basket</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CraftLikeSteve. Everything you need for your DIY projects.</p>
+    </footer>
+
+    <script src="basket.js"></script>
+    <script>
+        showCount();
+    </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand tools | CraftLikeSteve</title>
+    <link rel="icon" href="image/logo01.png">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mesStyless.css">
+</head>
+<body>
+    <script src="basket.js"></script>
+    <script>
+        showCount();
+    </script>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="image/logo01.png" alt="CraftLikeSteve logo"></a>
+            <span class="stt">CraftLikeSteve</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="basket.html">Basket (<span id="basket-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <a class="back-link" href="index.html">&larr; Back to categories</a>
+        <h1>Hand tools</h1>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image/CHmm.jpg" alt="Claw hammer">
+                <div class="product-info">
+                    <h3>Claw hammer</h3>
+                    <p class="price">19 TND</p>
+                    <button class="btn" onclick="addToBasket('Claw hammer', 19)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/ScrewD.jpg" alt="Screwdrivers Set (Flathead & Phillips)">
+                <div class="product-info">
+                    <h3>Screwdrivers Set (Flathead & Phillips)</h3>
+                    <p class="price">25 TND</p>
+                    <button class="btn" onclick="addToBasket('Screwdrivers Set (Flathead & Phillips)', 25)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/HexK.jpg" alt="Hex key">
+                <div class="product-info">
+                    <h3>Hex key</h3>
+                    <p class="price">15 TND</p>
+                    <button class="btn" onclick="addToBasket('Hex key', 15)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/AdjW.jpg" alt="Adjustable wrench">
+                <div class="product-info">
+                    <h3>Adjustable wrench</h3>
+                    <p class="price">28,5 TND</p>
+                    <button class="btn" onclick="addToBasket('Adjustable wrench', 28.5)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/PLset.jpg" alt="Pliers Set">
+                <div class="product-info">
+                    <h3>Pliers Set</h3>
+                    <p class="price">59 TND</p>
+                    <button class="btn" onclick="addToBasket('Pliers Set', 59)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/Mtp.jpg" alt="Tape measure">
+                <div class="product-info">
+                    <h3>Tape measure</h3>
+                    <p class="price">16,5 TND</p>
+                    <button class="btn" onclick="addToBasket('Tape measure', 16.5)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/HackS.jpg" alt="Hacksaw">
+                <div class="product-info">
+                    <h3>Hacksaw</h3>
+                    <p class="price">27 TND</p>
+                    <button class="btn" onclick="addToBasket('Hacksaw', 27)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/HandS.jpg" alt="Hand saw">
+                <div class="product-info">
+                    <h3>Hand saw</h3>
+                    <p class="price">29,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Hand saw', 29.9)">Add to basket</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="image/Slvl.jpg" alt="Spirit level">
+                <div class="product-info">
+                    <h3>Spirit level</h3>
+                    <p class="price">19,9 TND</p>
+                    <button class="btn" onclick="addToBasket('Spirit level', 19.9)">Add to basket</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CraftLikeSteve. Everything you need for your DIY projects.</p>
+    </footer>
+</body>
+</html>
